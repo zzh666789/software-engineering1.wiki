@@ -6,9 +6,9 @@
 ![NABCD](https://user-images.githubusercontent.com/83146733/193826846-61260421-e1ac-4be9-a851-21766b9b2565.png)
 ## 2.需求分析
 ### E-R图
-![ER图](https://user-images.githubusercontent.com/83146733/193826169-3e04ee5f-da35-42bb-8f75-eca85435ba51.png)
+![ER图](https://user-images.githubusercontent.com/83146733/193826206-085ebab8-4a61-47a2-871b-5b72f89f40e9.png)
 ### 数据流图
-![数据流图](https://user-images.githubusercontent.com/83146733/193826206-085ebab8-4a61-47a2-871b-5b72f89f40e9.png)
+![ER图]![01EC4F7057B25116515754FAD0B846AE](https://user-images.githubusercontent.com/83146733/204507033-5e7e29fb-fc63-4bbb-a921-eed6ec0cea58.png)
 ### UML用例图
 ![UML用例图](https://user-images.githubusercontent.com/83146733/193826214-3420792c-c3e4-4bbe-97f1-ac03e006be56.png)
 ## 3.原型设计
