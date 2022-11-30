@@ -18,4 +18,4 @@
 ### 甘特图
 ![甘特图](https://user-images.githubusercontent.com/83146733/193802656-0b654e98-a8cf-42a5-bcd8-5c7fb9b1eb38.png)
 ### 任务分配表
-![任务分配表](https://user-images.githubusercontent.com/83146733/193802731-e574cba0-fa30-48b7-88c8-e219f557689d.png)
+![image](https://user-images.githubusercontent.com/83146733/204709964-6c539c37-1051-4adb-b875-d7aa9feca3f2.png)
